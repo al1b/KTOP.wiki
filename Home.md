@@ -46,10 +46,10 @@ Example:
 
 ```
 Windows:
-KTOP.exe "d:/my-books/programming/csharp.epub"
+KTOP.CLI.exe "d:/my-books/programming/csharp.epub"
 
 Linux and Mac:
-./KTOP "./csharp.epub"
+./KTOP.CLI "./csharp.epub"
 ```
 
 ## Requirements
@@ -72,10 +72,14 @@ Depend on what distro you are using you need to install .NET Core runtime.
 [.NET Core For Mac OS X 10.11](http://www.microsoft.com/net/core#macos)
 
 
+## Build and run the source code
+
+https://github.com/al1b/KTOP/wiki/Build-and-Debug-the-source
+
 
 ## Roadmap
 
 
 1. Support `azw3` and `mobi` formats.
 2. Graphical User Interface rather than CLI
-3. ~~Compatibility with Mono or DOTNet Core ( be able to run on Linux or Mac )~~
+3. ~~Compatibility with Mono or .NET Core ( be able to run on Linux or Mac )~~ It's now cross-platform.
