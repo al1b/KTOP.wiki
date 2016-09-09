@@ -18,5 +18,23 @@ Depend on what distro you are using you need to install .NET Core runtime.
 
 ----
 
+Clone and download the project dependencies like below:
 
-https://github.com/al1b/KTOP.git
+    git clone https://github.com/al1b/KTOP.git
+    cd KTOP
+    dotnet restore
+
+Build and running the project:
+
+    cd ./src
+    cd ./KTOP.CLI
+	
+    dotnet build
+    dotnet run
+
+Publish the project:
+
+    cd ./src
+    cd ./KTOP.CLI
+	
+    dotnet publish
